@@ -1,0 +1,146 @@
+# Legal Domain Synonym Dictionary
+# Format: canonical_term -> list of synonyms
+
+liability:
+  - liability
+  - legal responsibility
+  - obligation
+  - accountability
+  - legal obligation
+
+indemnification:
+  - indemnification
+  - indemnity
+  - protection
+  - compensation
+  - hold harmless
+
+breach:
+  - breach
+  - violation
+  - infringement
+  - non-compliance
+  - default
+
+warranty:
+  - warranty
+  - guarantee
+  - assurance
+  - representation
+  - covenant
+
+confidentiality:
+  - confidentiality
+  - non-disclosure
+  - privacy
+  - secrecy
+  - proprietary information
+
+intellectual_property:
+  - intellectual property
+  - IP
+  - patents
+  - trademarks
+  - copyrights
+
+termination:
+  - termination
+  - cancellation
+  - ending
+  - conclusion
+  - expiry
+
+governing_law:
+  - governing law
+  - applicable law
+  - jurisdiction
+  - legal framework
+  - law
+
+dispute:
+  - dispute
+  - conflict
+  - disagreement
+  - controversy
+  - litigation
+
+arbitration:
+  - arbitration
+  - mediation
+  - dispute resolution
+  - alternative dispute resolution
+
+force_majeure:
+  - force majeure
+  - act of god
+  - unforeseeable circumstances
+  - extraordinary circumstances
+
+material_adverse_change:
+  - material adverse change
+  - MAC
+  - material adverse effect
+  - significant negative change
+
+representation:
+  - representation
+  - statement
+  - assertion
+  - declaration
+  - warranty
+
+covenant:
+  - covenant
+  - promise
+  - undertaking
+  - commitment
+  - agreement
+
+assignment:
+  - assignment
+  - transfer
+  - delegation
+  - conveyance
+
+amendment:
+  - amendment
+  - modification
+  - change
+  - alteration
+  - revision
+
+waiver:
+  - waiver
+  - release
+  - relinquishment
+  - abandonment
+
+consideration:
+  - consideration
+  - payment
+  - compensation
+  - value
+  - price
+
+party:
+  - party
+  - entity
+  - participant
+  - signatory
+  - counterparty
+
+obligation:
+  - obligation
+  - duty
+  - requirement
+  - responsibility
+  - commitment
+
+right:
+  - right
+  - entitlement
+  - privilege
+  - authority
+  - power
+
+

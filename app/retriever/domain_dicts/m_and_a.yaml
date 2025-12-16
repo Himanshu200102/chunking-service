@@ -1,0 +1,166 @@
+# M&A (Mergers & Acquisitions) Domain Synonym Dictionary
+# Format: canonical_term -> list of synonyms
+
+merger:
+  - merger
+  - consolidation
+  - combination
+  - amalgamation
+  - union
+
+acquisition:
+  - acquisition
+  - takeover
+  - purchase
+  - buyout
+  - transaction
+
+due_diligence:
+  - due diligence
+  - DD
+  - investigation
+  - review
+  - examination
+
+closing:
+  - closing
+  - completion
+  - consummation
+  - transaction close
+  - deal close
+
+purchase_price:
+  - purchase price
+  - consideration
+  - transaction value
+  - deal value
+  - acquisition price
+
+earn_out:
+  - earn-out
+  - contingent payment
+  - performance payment
+  - deferred consideration
+
+material_adverse_change:
+  - material adverse change
+  - MAC
+  - material adverse effect
+  - MAE
+  - significant negative change
+
+break_up_fee:
+  - break-up fee
+  - termination fee
+  - reverse break-up fee
+  - cancellation fee
+  - exit fee
+
+reverse_break_up_fee:
+  - reverse break-up fee
+  - reverse termination fee
+  - buyer break fee
+  - reverse break fee
+
+lock_box:
+  - lock-box
+  - locked box
+  - fixed price
+  - completion accounts
+
+completion_accounts:
+  - completion accounts
+  - closing accounts
+  - final accounts
+  - post-closing adjustment
+
+warranty:
+  - warranty
+  - representation
+  - guarantee
+  - assurance
+  - covenant
+
+indemnification:
+  - indemnification
+  - indemnity
+  - protection
+  - compensation
+  - hold harmless
+
+escrow:
+  - escrow
+  - escrow account
+  - holdback
+  - security deposit
+
+synergy:
+  - synergy
+  - synergies
+  - cost savings
+  - revenue enhancement
+  - combined benefits
+
+integration:
+  - integration
+  - post-merger integration
+  - combination
+  - consolidation
+
+target:
+  - target
+  - target company
+  - acquired company
+  - target entity
+
+acquirer:
+  - acquirer
+  - buyer
+  - purchaser
+  - acquiring company
+  - bidder
+
+seller:
+  - seller
+  - vendor
+  - selling shareholder
+  - divesting party
+
+valuation:
+  - valuation
+  - appraisal
+  - assessment
+  - worth
+  - enterprise value
+
+enterprise_value:
+  - enterprise value
+  - EV
+  - total enterprise value
+  - firm value
+
+equity_value:
+  - equity value
+  - market capitalization
+  - equity worth
+  - share value
+
+deal_structure:
+  - deal structure
+  - transaction structure
+  - acquisition structure
+  - merger structure
+
+share_purchase:
+  - share purchase
+  - stock purchase
+  - equity purchase
+  - share acquisition
+
+asset_purchase:
+  - asset purchase
+  - asset acquisition
+  - business purchase
+  - asset deal
+
+

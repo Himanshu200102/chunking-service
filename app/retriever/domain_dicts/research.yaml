@@ -1,0 +1,147 @@
+# Research Domain Synonym Dictionary
+# Format: canonical_term -> list of synonyms
+
+methodology:
+  - methodology
+  - method
+  - approach
+  - procedure
+  - research design
+
+hypothesis:
+  - hypothesis
+  - theory
+  - proposition
+  - assumption
+  - conjecture
+
+findings:
+  - findings
+  - results
+  - outcomes
+  - discoveries
+  - conclusions
+
+analysis:
+  - analysis
+  - examination
+  - study
+  - investigation
+  - evaluation
+
+data:
+  - data
+  - dataset
+  - information
+  - evidence
+  - observations
+
+sample:
+  - sample
+  - sample size
+  - participants
+  - subjects
+  - cohort
+
+statistical_significance:
+  - statistical significance
+  - significance
+  - p-value
+  - statistical test
+  - significance test
+
+correlation:
+  - correlation
+  - relationship
+  - association
+  - connection
+  - link
+
+causation:
+  - causation
+  - cause
+  - causal relationship
+  - causal effect
+
+variable:
+  - variable
+  - factor
+  - parameter
+  - dimension
+  - attribute
+
+control_group:
+  - control group
+  - control
+  - baseline
+  - reference group
+
+experimental_group:
+  - experimental group
+  - treatment group
+  - intervention group
+  - test group
+
+bias:
+  - bias
+  - systematic error
+  - distortion
+  - skew
+  - prejudice
+
+validity:
+  - validity
+  - accuracy
+  - correctness
+  - soundness
+  - reliability
+
+reliability:
+  - reliability
+  - consistency
+  - reproducibility
+  - stability
+  - dependability
+
+peer_review:
+  - peer review
+  - review
+  - evaluation
+  - assessment
+  - critique
+
+publication:
+  - publication
+  - paper
+  - article
+  - study
+  - research paper
+
+literature_review:
+  - literature review
+  - review
+  - survey
+  - overview
+  - state of the art
+
+meta_analysis:
+  - meta-analysis
+  - systematic review
+  - quantitative review
+  - pooled analysis
+
+quantitative:
+  - quantitative
+  - numerical
+  - statistical
+  - measurable
+  - data-driven
+
+qualitative:
+  - qualitative
+  - descriptive
+  - narrative
+  - interpretive
+  - non-numerical
+
+

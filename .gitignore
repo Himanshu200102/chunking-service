@@ -1,0 +1,5 @@
+
+# Local LLM model binaries (GGUF) - do not commit
+*.gguf
+app/models/
+app/llama_model/

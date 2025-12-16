@@ -1,0 +1,126 @@
+# Finance Domain Synonym Dictionary
+# Format: canonical_term -> list of synonyms
+
+termination_fee:
+  - termination fee
+  - break-up fee
+  - cancellation penalty
+  - exit charge
+  - termination charge
+  - early termination fee
+
+earnings:
+  - earnings
+  - profit
+  - income
+  - revenue
+  - net income
+  - bottom line
+
+revenue:
+  - revenue
+  - sales
+  - turnover
+  - income
+  - receipts
+
+liability:
+  - liability
+  - obligation
+  - debt
+  - responsibility
+  - commitment
+
+asset:
+  - asset
+  - property
+  - holding
+  - investment
+  - resource
+
+dividend:
+  - dividend
+  - distribution
+  - payout
+  - shareholder payment
+
+interest_rate:
+  - interest rate
+  - interest
+  - borrowing cost
+  - cost of capital
+  - rate
+
+loan:
+  - loan
+  - credit
+  - financing
+  - advance
+  - borrowing
+
+collateral:
+  - collateral
+  - security
+  - guarantee
+  - pledge
+  - asset backing
+
+default:
+  - default
+  - non-payment
+  - failure to pay
+  - breach of payment
+  - payment default
+
+bankruptcy:
+  - bankruptcy
+  - insolvency
+  - liquidation
+  - receivership
+  - administration
+
+merger:
+  - merger
+  - consolidation
+  - combination
+  - amalgamation
+
+acquisition:
+  - acquisition
+  - takeover
+  - purchase
+  - buyout
+
+equity:
+  - equity
+  - ownership
+  - stake
+  - shareholding
+  - stock
+
+debt:
+  - debt
+  - liability
+  - obligation
+  - borrowing
+  - loan
+
+valuation:
+  - valuation
+  - appraisal
+  - assessment
+  - worth
+  - value
+
+EBITDA:
+  - EBITDA
+  - earnings before interest taxes depreciation amortization
+  - operating profit
+
+cash_flow:
+  - cash flow
+  - cash generation
+  - liquidity
+  - cash position
+
+
